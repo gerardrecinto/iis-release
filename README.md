@@ -2,7 +2,7 @@
 
 Ship a zip to IIS, check it is healthy, and put the old version back if it is not. PowerShell module, Azure DevOps pipeline, and Terraform for Azure and AWS.
 
-Site: https://gerardrecinto.github.io/iis-release-lab/
+Site: https://gerardrecinto.github.io/iis-release/
 
 ## What runs in CI
 
